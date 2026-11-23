@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **AI Safety and Evaluation Research**
 
-- 🌱 I’m currently learning **LLM fine-tuning, Agent Evaluation, Low resource**
+- 🌱 I’m currently learning **LLM fine-tuning, Agent Evaluation**
 
 - 💬 Ask me about **Python, LLMs, RAG , ML**
 
