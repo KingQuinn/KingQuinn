@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **yunusakhadija0@gmail.com**
 
-- ⚡ Fun fact **I'm allergic to honey, Naruto is my favourite anime**
+- ⚡ Fun fact **I'm allergic to honey, my favourite anime is Naruto**
 
 <h3 align="left">You can Connect with me:</h3>
 <p align="left">
