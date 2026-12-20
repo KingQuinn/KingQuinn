@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **LLM fine-tuning, Agent Evaluation**
 
-- 💬 Ask me about **Python, LLMs, RAG , Machine Learning**
+- 💬 Ask me about **Python, LLMs, RAG , Machine Learning, operations**
 
 - 📫 How to reach me **yunusakhadija0@gmail.com**
 
